@@ -1,0 +1,142 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #EDF1D6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 60px;
+    background: #609966;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.nav-links a {
+    color: #EDF1D6;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: background 0.2s, color 0.2s;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    background: #90B67C;
+    color: #EDF1D6;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-right input {
+    background: #ffffff;
+    padding: 6px 12px;
+    border-radius: 16px;
+    outline: none;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    max-width: 180px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.nav-right input:focus {
+    border-color: #609966;
+    box-shadow: 0 0 5px rgba(96, 153, 102, 0.5);
+}
+
+.notif {
+    width: 28px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.notif:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: scale(1.1);
+}
+
+.notif i {
+    color: #609966;
+    font-size: 14px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dashboard-card {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #EDF1D6;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.map-frame {
+    width: 1000px;
+    height: 430px;
+    border-radius: 14px;
+    border: none;
+}
+
+.side-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.25);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 20;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.side-btn:hover {
+    background: rgba(0,0,0,0.45);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.side-btn.left {
+    left: -25px;
+}
+
+.side-btn.right {
+    right: -25px;
+}
